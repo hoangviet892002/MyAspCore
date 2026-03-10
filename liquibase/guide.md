@@ -1,0 +1,1 @@
+cd ./liquibase && chmod +x liquibase-menu.sh && ./liquibase-menu.sh
